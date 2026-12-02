@@ -1,4 +1,4 @@
-# Galaxy Odyssey 2144 - version simplifiee
+# Galaxy Odyssey 2144
 # Menu : gauche/droite = choisir le niveau, Espace = jouer, C = couleur du vaisseau
 # Jeu  : fleches gauche/droite (ou Q/D) = changer de voie
 # R = rejouer, M = menu, Echap = quitter
