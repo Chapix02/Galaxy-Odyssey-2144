@@ -1,0 +1,35 @@
+
+#création dictionnaires niveaux.
+
+niveau_1 = {"niveau":1,
+"planete":"Terre",
+"vitesse":5,
+"longueur":3000,
+"difficulté":"facile",
+"quota_pieces":20}
+
+
+niveau_2 = {"niveau":2,
+"planete":"Lune",
+"vitesse":7,
+"longueur":4000,
+"difficulté":"moyenne",
+"quota_pieces":30}
+
+
+niveau_3={"niveau":3,
+"planete":"Mars",
+"vitesse":9,
+"longueur":5000,
+"difficulté":"difficile",
+"quota_pieces":40}
+
+niveaux = [niveau_1,niveau_2,niveau_3]
+
+#def charger_niveau pour faciliter le travail d'Issame et Wassim vous pouvez ainsi associer le niveau que vous voulez à n'importe quoi.
+
+def charger_niveau(nombre):
+    if len(niveaux)>=nombre>=1:
+        return niveaux[nombre-1]
+    else:
+        return None
